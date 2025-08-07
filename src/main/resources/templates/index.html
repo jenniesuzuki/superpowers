@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Worst Superpowers</title>
+</head>
+<body>
+
+<h1>Piores Superpoderes</h1>
+
+<ul>
+    <li th:each="superpower : ${superpowers}">
+        <span th:text="${superpower.id}"></span>
+        <span th:text="${superpower.name}"></span>
+    </li>
+</ul>
+
+</body>
+</html>
